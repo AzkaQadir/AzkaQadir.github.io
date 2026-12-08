@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research · Azka Qadir</title>
+<meta name="description" content="Azka Qadir – AI researcher working on trustworthy vision-language models, hallucination and evaluation.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath d=%22M12 2.5l2.7 6 6.5.6-4.9 4.3 1.5 6.4L12 16.5l-5.8 3.3 1.5-6.4L2.8 9.1l6.5-.6z%22 fill=%22%23E8C56A%22 stroke=%22%232E2A3B%22 stroke-width=%221.3%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&amp;family=DM+Sans:wght@400;500;700&amp;family=DM+Serif+Display:ital@0;1&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F2EADC}
+a{color:#4A5F78}a:hover{color:#25344F}
+.tape{background:repeating-linear-gradient(45deg,rgba(97,120,145,.75) 0 8px,rgba(214,226,238,.85) 8px 16px)}
+.tape2{background:repeating-linear-gradient(-45deg,rgba(99,32,36,.7) 0 8px,rgba(213,184,147,.85) 8px 16px)}
+.lined{background-color:#FFFDF8;background-image:linear-gradient(transparent 31px,#D8E0E9 31px);background-size:100% 32px}
+</style>
+<style>@media (max-width:700px){nav{border-radius:24px !important}h1{font-size:48px !important}}</style>
+</head>
+<body>
+<div style="min-height: 100vh; box-sizing: border-box; font-family: 'DM Sans', system-ui, sans-serif; color: #25344F; background: #F2EADC; padding: 28px 24px 64px; overflow: hidden">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 72px">
+
+<!-- NAV -->
+<nav style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 20px; background: #FFFDF8; border: 1.5px solid #25344F; border-radius: 999px; box-shadow: 4px 4px 0 #25344F">
+<a href="index.html" style="font-family: 'Caveat', cursive; font-size: 30px; font-weight: 700; color: #25344F; text-decoration: none">azka.qadir</a>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-size: 15px; font-weight: 500">
+<a href="index.html" style="padding: 10px 16px; border-radius: 999px; color: #25344F; text-decoration: none">Hello</a>
+<a href="research.html" style="padding: 10px 16px; border-radius: 999px; background: #D8E0E9; color: #25344F; text-decoration: none">Research</a>
+<a href="projects.html" style="padding: 10px 16px; border-radius: 999px; color: #25344F; text-decoration: none">Projects</a>
+<a href="now.html" style="padding: 10px 16px; border-radius: 999px; color: #25344F; text-decoration: none">Now</a>
+<a href="writing.html" style="padding: 10px 16px; border-radius: 999px; color: #25344F; text-decoration: none">Writing &amp; Experience</a>
+<a href="contact.html" style="padding: 10px 16px; border-radius: 999px; color: #25344F; text-decoration: none">Beyond &amp; Contact</a>
+</div>
+</nav>
+
+<!-- HEADER -->
+<header style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 999 1 600px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-family: 'Caveat', cursive; font-size: 34px; color: #632024; transform: rotate(-2deg); transform-origin: left">the big question</p>
+<h1 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 64px; line-height: 1.02; letter-spacing: -0.5px">Can we trust what vision-language models <span style="font-style: italic; color: #4A5F78">say they see?</span></h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; max-width: 680px; color: #3E4B62">VLMs describe images fluently, but fluent is not the same as faithful. I build benchmarks, metrics and controlled tests that show where multimodal models fail, so we can make them more reliable.</p>
+</div>
+<div style="flex: 1 1 260px; display: flex; justify-content: center">
+<img src="images/pigeon.png" alt="Hand-drawn sticker of a wide-eyed purple pigeon with big yellow eyes" style="height: 300px; width: auto; display: block; transform: rotate(4deg)">
+</div>
+</header>
+
+<!-- THREE THREADS -->
+<section style="display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap">
+<h2 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 42px">Three threads I'm pulling</h2>
+<span style="font-family: 'Caveat', cursive; font-size: 26px; color: #4A5F78">each one asks a model to prove it</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px">
+
+<article style="position: relative; background: #FFFDF8; border: 1.5px solid #25344F; border-radius: 8px; padding: 34px 26px 26px; box-shadow: 6px 6px 0 #617891; transform: rotate(-0.8deg); display: flex; flex-direction: column; gap: 12px">
+<div class="tape" style="position: absolute; top: -13px; left: 24px; width: 92px; height: 26px; transform: rotate(-5deg)"></div>
+<span style="font-family: 'Caveat', cursive; font-size: 40px; font-weight: 700; color: #617891; line-height: 1">01</span>
+<h3 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 26px; line-height: 1.15">Do VLMs really understand object states?</h3>
+<span style="align-self: flex-start; padding: 4px 12px; background: #D8E0E9; border-radius: 999px; font-size: 13px; font-weight: 700">MS thesis · NUST</span>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3E4B62">Can vision-language models tell whether a cup is empty, a door is open or a banana is sliced? I built a benchmark and an evaluation framework to test exactly that.</p>
+<p style="margin: 0; font-family: 'Caveat', cursive; font-size: 24px; color: #617891">full details coming with the paper</p>
+
+
+</article>
+
+<article style="position: relative; background: #FFFDF8; border: 1.5px solid #25344F; border-radius: 8px; padding: 34px 26px 26px; box-shadow: 6px 6px 0 #632024; transform: rotate(0.6deg); display: flex; flex-direction: column; gap: 12px">
+<div class="tape2" style="position: absolute; top: -13px; left: 50%; width: 92px; height: 26px; transform: translateX(-50%) rotate(3deg)"></div>
+<span style="font-family: 'Caveat', cursive; font-size: 40px; font-weight: 700; color: #632024; line-height: 1">02</span>
+<h3 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 26px; line-height: 1.15">Do medical VLMs actually use the evidence?</h3>
+<span style="align-self: flex-start; padding: 4px 12px; background: #EAD5CF; border-radius: 999px; font-size: 13px; font-weight: 700">Chest X-rays · reliance</span>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3E4B62">I designed a time-matched reliance measure on real follow-up chest X-rays, with same-patient controls and patient-clustered bootstrap CIs.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3E4B62">Accuracy and reliance can split apart: with a planted shortcut, AUC rose from 0.82 to 1.00 while reliance on the true evidence fell to zero. MedGemma relies on effusion evidence; Qwen2.5-VL-7B shows none.</p>
+</article>
+
+<article style="position: relative; background: #FFFDF8; border: 1.5px solid #25344F; border-radius: 8px; padding: 34px 26px 26px; box-shadow: 6px 6px 0 #6F4D38; transform: rotate(-0.4deg); display: flex; flex-direction: column; gap: 12px">
+<div class="tape" style="position: absolute; top: -13px; right: 24px; width: 92px; height: 26px; transform: rotate(6deg)"></div>
+<span style="font-family: 'Caveat', cursive; font-size: 40px; font-weight: 700; color: #6F4D38; line-height: 1">03</span>
+<h3 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 26px; line-height: 1.15">Do they hold the line under pressure?</h3>
+<span style="align-self: flex-start; padding: 4px 12px; background: #EADBC2; border-radius: 999px; font-size: 13px; font-weight: 700">Apart Research sprint</span>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3E4B62">I built OSD-MASK-33 and hid the key region of each image at pixel level, with careful controls across 3,360 model calls.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3E4B62">Models said "cannot tell" 91–97% of the time when evidence was hidden. But one false claim from the user made them give up a visibly correct "empty" answer in 47–100% of cases.</p>
+</article>
+</div>
+</section>
+
+<!-- BIG FINDING -->
+<section style="display: flex; justify-content: center">
+<div style="position: relative; max-width: 820px; background: #E6CFAA; padding: 36px 44px; transform: rotate(-1.2deg); box-shadow: 5px 7px 0 rgba(46,42,59,.18); text-align: center">
+<svg style="position: absolute; top: -20px; left: 40px" width="44" height="44" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.7 6 6.5.6-4.9 4.3 1.5 6.4L12 16.5l-5.8 3.3 1.5-6.4L2.8 9.1l6.5-.6z" fill="#D5B893" stroke="#25344F" stroke-width="1.3" stroke-linejoin="round"></path></svg>
+<p style="margin: 0 0 8px; font-family: 'Caveat', cursive; font-size: 28px; color: #6F4D38">a lesson I keep coming back to</p>
+<p style="margin: 0; font-family: 'DM Serif Display', serif; font-size: 36px; line-height: 1.2">A high score doesn't always mean a model is <i>looking at the right evidence</i>.</p>
+<p style="margin: 10px 0 0; font-size: 15px; color: #3E4B62">From my medical VLM work: accuracy alone can hide a model that has learned a shortcut.</p>
+</div>
+</section>
+
+<!-- PHD QUESTIONS + TOOLKIT -->
+<section style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div class="lined" style="flex: 999 1 520px; min-width: 0; position: relative; border: 1.5px solid #25344F; border-radius: 6px; padding: 30px 32px 28px; box-shadow: 6px 6px 0 #25344F; display: flex; flex-direction: column; gap: 16px">
+<div class="tape2" style="position: absolute; top: -13px; left: 36px; width: 100px; height: 26px; transform: rotate(-4deg)"></div>
+<h2 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 34px">Questions I want to chase Next</h2>
+<div style="display: flex; gap: 14px; align-items: flex-start">
+<svg style="flex: none; margin-top: 2px" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4A5F78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"></rect><path d="M8 12l3 3 5-6"></path></svg>
+<p style="margin: 0; font-size: 17px; line-height: 1.55">How do we measure whether a model is <b>faithful</b> to an image, not just fluent about it?</p>
+</div>
+<div style="display: flex; gap: 14px; align-items: flex-start">
+<svg style="flex: none; margin-top: 2px" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4A5F78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"></rect><path d="M8 12l3 3 5-6"></path></svg>
+<p style="margin: 0; font-size: 17px; line-height: 1.55">When should a model say <b>"I can't tell"</b>, and how do we keep it honest when users push back?</p>
+</div>
+<div style="display: flex; gap: 14px; align-items: flex-start">
+<svg style="flex: none; margin-top: 2px" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4A5F78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"></rect><path d="M8 12l3 3 5-6"></path></svg>
+<p style="margin: 0; font-size: 17px; line-height: 1.55">Can evaluation catch <b>shortcuts</b> before a model is trusted in high-stakes settings like medicine?</p>
+</div>
+</div>
+
+<aside style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Caveat', cursive; font-size: 36px; font-weight: 700">my research toolkit</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<span style="padding: 9px 15px; background: #FFFDF8; border: 1.5px solid #25344F; border-radius: 999px; font-size: 14px; font-weight: 500">Benchmark design</span>
+<span style="padding: 9px 15px; background: #FFFDF8; border: 1.5px solid #25344F; border-radius: 999px; font-size: 14px; font-weight: 500">Custom metrics</span>
+<span style="padding: 9px 15px; background: #FFFDF8; border: 1.5px solid #25344F; border-radius: 999px; font-size: 14px; font-weight: 500">Human agreement (Cohen's kappa)</span>
+<span style="padding: 9px 15px; background: #FFFDF8; border: 1.5px solid #25344F; border-radius: 999px; font-size: 14px; font-weight: 500">Contrast sets</span>
+<span style="padding: 9px 15px; background: #FFFDF8; border: 1.5px solid #25344F; border-radius: 999px; font-size: 14px; font-weight: 500">Ablation studies</span>
+<span style="padding: 9px 15px; background: #FFFDF8; border: 1.5px solid #25344F; border-radius: 999px; font-size: 14px; font-weight: 500">Bootstrap CIs</span>
+<span style="padding: 9px 15px; background: #FFFDF8; border: 1.5px solid #25344F; border-radius: 999px; font-size: 14px; font-weight: 500">McNemar &amp; DeLong tests</span>
+<span style="padding: 9px 15px; background: #FFFDF8; border: 1.5px solid #25344F; border-radius: 999px; font-size: 14px; font-weight: 500">Simulation studies</span>
+<span style="padding: 9px 15px; background: #FFFDF8; border: 1.5px solid #25344F; border-radius: 999px; font-size: 14px; font-weight: 500">PyTorch · Transformers</span>
+</div>
+</aside>
+</section>
+
+<!-- FOOTER -->
+<footer style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 28px; border-top: 2px dashed #C7B392">
+<a href="index.html" style="display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; background: #FFFDF8; border: 1.5px solid #25344F; border-radius: 999px; color: #25344F; text-decoration: none; font-weight: 700">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"></path><path d="M11 6l-6 6 6 6"></path></svg>Hello</a>
+<span style="font-family: 'Caveat', cursive; font-size: 26px; color: #5A6577">page 2 of 6</span>
+<a href="projects.html" style="display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; background: #D8E0E9; border: 1.5px solid #25344F; border-radius: 999px; color: #25344F; text-decoration: none; font-weight: 700; box-shadow: 4px 4px 0 #25344F">Next: projects
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+</footer>
+
+</div>
+</div>
+</body>
+</html>
